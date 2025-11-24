@@ -1,0 +1,9 @@
+File Name,Type,Purpose,Lines of Code (approx),Key Features
+server.js,JavaScript,Main API Application,~280,"Express server, CRUD endpoints, Authentication, Validation, Pagination, Sorting, Filtering, Error handling"
+package.json,JSON,Project Configuration,~20,"Dependencies (express, dotenv, jsonwebtoken), NPM scripts"
+README.md,Markdown,Complete API Documentation,~400,"Installation guide, All endpoints documented, Sample requests/responses, Testing instructions"
+test-api.js,JavaScript,Automated Test Suite,~280,"20 comprehensive tests, HTTP requests, Assertions, Test summary"
+Task-API-Postman-Collection.json,JSON,Postman Collection,~150,"Pre-configured requests, All endpoints, Sample data"
+Quick-Start-Guide.md,Markdown,Setup Guide,~200,"Step-by-step installation, Quick commands, Troubleshooting"
+.gitignore,Config,Git Ignore Rules,~25,"Node_modules, Logs, Environment files, IDE files"
+PROJECT-SUMMARY.md,Markdown,Project Overview,~300,"Requirements checklist, File descriptions, Compliance verification"
